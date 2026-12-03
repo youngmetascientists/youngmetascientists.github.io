@@ -34,12 +34,12 @@ navigation:
     url: /about
   - text: Events
     url: /events.html
-  - text: Blog
-    url: /blog.html
-  - text: Members
+  - text: Board
     url: /members.html
   - text: Gallery
     url: /gallery.html
+  - text: Blog
+    url: /blog.html
 
 # The shortname for your Disqus site to enable comments.
 #disqus: justgoodthemes
